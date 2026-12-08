@@ -104,10 +104,10 @@ export interface MicrosoftOutlookV2NodeParameters {
     /** Comma-separated list of email addresses of recipients */
     readonly to?: string;
 
-    /** Default: "2026-12-02T06:23:35.400+00:00" */
+    /** Default: "2026-12-08T21:02:32.225+00:00" */
     readonly startDateTime?: string;
 
-    /** Default: "2026-12-02T06:53:35.400+00:00" */
+    /** Default: "2026-12-08T21:32:32.225+00:00" */
     readonly endDateTime?: string;
 
     /**
